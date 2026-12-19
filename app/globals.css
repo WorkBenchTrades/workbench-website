@@ -9,13 +9,40 @@ html {
 }
 
 body {
-  background-color: #f5f2ed;
+  background-color: #18181b;
+  font-family: var(--font-body), 'Inter', 'Helvetica Neue', Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-@media (max-width: 768px) {
-  nav > div:last-child a:not(:last-child) {
-    display: none;
+h1, h2, h3 {
+  font-family: var(--font-heading), 'Space Grotesk', sans-serif;
+}
+
+a {
+  min-height: 1px;
+}
+
+/* Nav wraps instead of hiding links on narrow screens */
+@media (max-width: 640px) {
+  .wb-nav {
+    flex-wrap: wrap;
+    row-gap: 12px;
+  }
+  .wb-nav-links {
+    gap: 20px;
+  }
+  .wb-hero-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .wb-hero-phone {
+    order: -1;
+    margin: 0 auto;
+  }
+  .wb-hero-h1 {
+    font-size: 40px !important;
+  }
+  .wb-features-grid {
+    grid-template-columns: 1fr !important;
   }
 }
